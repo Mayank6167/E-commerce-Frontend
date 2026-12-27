@@ -57,6 +57,4 @@ Open the local URL printed by Vite. Run `npm run lint` to check the source, `npm
 
 For your own deployment, set `VITE_CONTACT_FORM_RECIPIENT` in a local `.env.local` file to your FormSubmit recipient or alias before building. Activate the recipient with FormSubmit before accepting messages.
 
-### Manual deployment
 
-Run `npm run build` and upload the generated `dist/` folder to Netlify. Configure Netlify to serve `index.html` for client-side routes so direct visits and refreshes work on `/shop`, `/cart`, and `/contact`.
