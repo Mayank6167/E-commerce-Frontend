@@ -2,7 +2,7 @@
 
 Blackbird is a responsive e-commerce demo built with React and Vite. It takes shoppers from browsing products to an order confirmation, with a shopping bag that stays saved in the browser between visits.
 
-**[View the live demo on Netlify](https://personalecommerce.netlify.app/)**
+**[Live demo](https://personalecommerce.netlify.app/)**
 
 ## How it works
 
