@@ -6,27 +6,23 @@ Blackbird is a responsive e-commerce demo built with React and Vite. It takes sh
 
 ## How it works
 
-| Page | Functionality |
-| --- | --- |
-| **Home** (`/`) | Browse featured products and collections. Selecting a collection opens the shop with its category filter applied. |
-| **Shop** (`/shop`) | Search by product name, category, or variant. Filter by category and sort by price. Search, filter, and sort selections are stored in the URL so the same results can be bookmarked or shared. |
-| **Shopping bag** (`/cart`) | Add items from product cards, adjust quantities, and see the subtotal, delivery fee, and total in Indian rupees. The bag count updates as quantities change. Delivery is ₹99 and becomes free when the subtotal exceeds ₹2,999. |
-| **Demo checkout** | **Place order** clears the shopping bag and shows an **Order placed!** confirmation. This is a browser-only simulation with no payment processing or fulfillment. |
-| **Contact** (`/contact`) | Read shopping FAQs or send a message through FormSubmit. |
+- **Home** (`/`) — Browse featured products and collections. Selecting a collection opens the shop with its category filter applied.
+- **Shop** (`/shop`) — Search by product name, category, or variant. Filter by category and sort by price. Search, filter, and sort selections are stored in the URL so the same results can be bookmarked or shared.
+- **Shopping bag** (`/cart`) — Add items from product cards, adjust quantities, and see the subtotal, delivery fee, and total in Indian rupees. The bag count updates as quantities change. Delivery is ₹99 and becomes free when the subtotal exceeds ₹2,999.
+- **Demo checkout** — **Place order** clears the shopping bag and shows an **Order placed!** confirmation. This is a browser-only simulation with no payment processing or fulfillment.
+- **Contact** (`/contact`) — Read shopping FAQs or send a message through FormSubmit.
 
 ## Technology stack
 
-| Technology | Role in the project |
-| --- | --- |
-| **React and JavaScript (JSX)** | Render pages and reusable components. React state manages bag quantities, add-to-bag notifications, and the checkout confirmation. |
-| **React Router DOM** | Handles page navigation and keeps the shop filters in the query string. |
-| **Vite** | Runs the local development server and builds the production site into `dist/`. |
-| **CSS** | Styles the storefront in `src/index.css` using Grid, Flexbox, media queries, and keyboard focus styles. Tailwind CSS is configured in Vite, while the storefront styling lives in the custom stylesheet. |
-| **React Icons** | Provides icons for navigation, the shopping bag, quantity controls, and the order confirmation. |
-| **Browser localStorage** | Persists the shopping bag across page reloads on the same browser. |
-| **FormSubmit** | Delivers messages from the contact form to the configured recipient. |
-| **Oxlint** | Checks the JavaScript and JSX source for lint issues. |
-| **GitHub and Netlify** | GitHub hosts the source code. Netlify serves the manually deployed production build. |
+- **React and JavaScript (JSX)** — Render pages and reusable components. React state manages bag quantities, add-to-bag notifications, and the checkout confirmation.
+- **React Router DOM** — Handles page navigation and keeps the shop filters in the query string.
+- **Vite** — Runs the local development server and builds the production site into `dist/`.
+- **CSS** — Styles the storefront in `src/index.css` using Grid, Flexbox, media queries, and keyboard focus styles. Tailwind CSS is configured in Vite, while the storefront styling lives in the custom stylesheet.
+- **React Icons** — Provides icons for navigation, the shopping bag, quantity controls, and the order confirmation.
+- **Browser localStorage** — Persists the shopping bag across page reloads on the same browser.
+- **FormSubmit** — Delivers messages from the contact form to the configured recipient.
+- **Oxlint** — Checks the JavaScript and JSX source for lint issues.
+- **GitHub and Netlify** — GitHub hosts the source code. Netlify serves the manually deployed production build.
 
 ## Project structure
 
